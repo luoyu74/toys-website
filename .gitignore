@@ -1,0 +1,11 @@
+.DS_Store
+
+assets/.DS_Store
+# Local settings and uploaded files
+config/local.php
+.env
+.env.*
+*.log
+.vscode/
+assets/img/profile_photo/*
+!assets/img/profile_photo/user_icon.svg

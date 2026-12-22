@@ -1,0 +1,2009 @@
+/* =========================================
+   DARK THEME GLOBALS
+   ========================================= */
+
+/* 1. Core Variables Override */
+body.dark-theme {
+  /* Backgrounds */
+  --body-color: #0f172a;
+  --container-color: #1e293b;
+  --nav-bg: #1e293b;
+  --footer-bg: #1e293b;
+  /* Matches Nav */
+
+  /* Text */
+  --title-color: #f1f5f9;
+  --text-color: #cbd5e1;
+  --text-color-light: #94a3b8;
+
+  /* Borders & Accents */
+  --border-color: #334155;
+  --border-color-alt: #334155;
+  --first-color: #34d399;
+}
+
+/* 2. Global Component Fixes */
+
+/* Header & Nav */
+body.dark-theme .header {
+  background-color: var(--nav-bg);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .header__top {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+body.dark-theme .nav__link {
+  color: var(--title-color);
+}
+
+body.dark-theme .nav__link:hover,
+body.dark-theme .active-link {
+  color: var(--first-color);
+}
+
+/* Fix Icons (Cart, Wishlist, Search) to be white */
+body.dark-theme .header__action-btn img,
+body.dark-theme .search__btn img {
+  filter: brightness(0) invert(1);
+}
+
+/* Footer Text Visibility */
+body.dark-theme .footer__title,
+body.dark-theme .footer__link,
+body.dark-theme .footer__description,
+body.dark-theme .footer__subtitle,
+body.dark-theme .copyright,
+body.dark-theme .designer,
+body.dark-theme .footer__contact {
+  color: var(--text-color);
+}
+
+/* Inputs & Forms (Global) */
+body.dark-theme input,
+body.dark-theme textarea,
+body.dark-theme select,
+body.dark-theme .form__input {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+/* Auth Cards (Login/Register) */
+body.dark-theme .auth-card {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+}
+
+/* =========================================
+   ABOUT PAGE DARK THEME OVERRIDES
+   ========================================= */
+
+/* 1. Hero Section */
+body.dark-theme .about-hero {
+  /* Assuming the hero has a background image, we add a dark overlay */
+  background-color: var(--body-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .about-hero h1,
+body.dark-theme .about-hero .hero-subtitle {
+  color: #f1f5f9;
+  /* Keep text white/bright for contrast against hero bg */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* 2. General Section Text & Backgrounds */
+body.dark-theme .about-section {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .about-section h2,
+body.dark-theme .section-title,
+body.dark-theme .store-header h3,
+body.dark-theme .feature-item h4,
+body.dark-theme .value-card h3 {
+  color: var(--title-color);
+}
+
+body.dark-theme .about-section p,
+body.dark-theme .store-details p,
+body.dark-theme .feature-item p {
+  color: var(--text-color);
+}
+
+/* 3. Image Placeholder (Story Section) */
+body.dark-theme .image-placeholder {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .image-placeholder i {
+  color: var(--first-color);
+}
+
+/* 4. Value Cards (Mission & Values) */
+body.dark-theme .value-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+  /* Flatten depth in dark mode */
+}
+
+body.dark-theme .value-icon {
+  background-color: rgba(52, 211, 153, 0.1);
+  /* --first-color with low opacity */
+  color: var(--first-color);
+}
+
+/* 5. Map & Store Locations */
+/* Google Maps Dark Mode Trick: Inverts colors to look "Dark" */
+body.dark-theme .map-container iframe {
+  filter: invert(90%) hue-rotate(180deg) contrast(90%);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .store-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+body.dark-theme .store-card:hover {
+  border-color: var(--first-color);
+}
+
+body.dark-theme .store-header i {
+  color: var(--first-color);
+}
+
+body.dark-theme .store-badge {
+  background-color: var(--first-color);
+  color: var(--body-color);
+  /* Dark text on green badge for readability */
+  font-weight: 600;
+}
+
+body.dark-theme .store-details i {
+  color: var(--text-color-light);
+}
+
+/* 6. Features Grid (Why Choose Us) */
+body.dark-theme .feature-item {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+body.dark-theme .feature-item i {
+  color: var(--first-color);
+  background-color: transparent;
+  /* Remove bg if defined in light mode */
+}
+
+/* 7. CTA Section */
+body.dark-theme .cta-section {
+  background-color: var(--container-color);
+  /* Slightly lighter than body */
+  border-top: 1px solid var(--border-color);
+}
+
+body.dark-theme .cta-content h2 {
+  color: var(--title-color);
+}
+
+/* CTA Buttons */
+body.dark-theme .cta-btn.primary-btn {
+  background-color: var(--first-color);
+  color: var(--body-color);
+  border: 1px solid var(--first-color);
+}
+
+body.dark-theme .cta-btn.primary-btn:hover {
+  background-color: transparent;
+  color: var(--first-color);
+}
+
+body.dark-theme .cta-btn.secondary-btn {
+  background-color: transparent;
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .cta-btn.secondary-btn:hover {
+  border-color: var(--first-color);
+  color: var(--first-color);
+}
+
+/* =========================================
+   HERO SECTION DARK THEME
+   ========================================= */
+
+body.dark-theme .about-hero {
+  /* 1. Darken the background. 
+       If you use a background-image, this adds a dark tint over it. 
+       Replace 'url(...)' with your actual image path if defined here. */
+  background: linear-gradient(rgba(43, 59, 95, 0.8), rgba(52, 101, 113, 0.8)), url('../images/about-bg.jpg');
+
+  /* Fallback if no image is used */
+  background-color: var(--container-color);
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .about-hero h1 {
+  color: var(--title-color);
+  /* Adds a subtle shadow to make text pop against the background */
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-theme .about-hero .hero-subtitle {
+  /* Uses your mint green accent color */
+  color: var(--first-color);
+  font-weight: 500;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================================
+   FEEDBACK PAGE DARK THEME
+   ========================================= */
+
+/* 1. Page Header */
+body.dark-theme .feedback-page {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .page-header h1 {
+  color: var(--title-color);
+}
+
+body.dark-theme .page-header p {
+  color: var(--text-color);
+}
+
+/* 2. Main Containers (Form & Sidebar) */
+body.dark-theme .feedback-form-section,
+body.dark-theme .info-card,
+body.dark-theme .feedback-history {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+body.dark-theme .form-header h2,
+body.dark-theme .info-card h3,
+body.dark-theme .feedback-history h3 {
+  color: var(--title-color);
+}
+
+body.dark-theme .form-header,
+body.dark-theme .info-card {
+  background: linear-gradient(rgba(43, 59, 95, 0.8), rgba(52, 101, 113, 0.8));
+}
+
+body.dark-theme .form-header p {
+  color: var(--text-color);
+}
+
+/* 3. Form Inputs */
+body.dark-theme .form-group label {
+  color: var(--title-color);
+}
+
+body.dark-theme .form-control {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .form-control:focus {
+  border-color: var(--first-color);
+  background-color: var(--input-bg);
+}
+
+body.dark-theme .form-control::placeholder {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .char-count {
+  color: var(--text-color-light);
+}
+
+/* 4. Rating Section */
+body.dark-theme .rating-display {
+  color: var(--text-color);
+}
+
+body.dark-theme .rating-display.active {
+  color: var(--first-color);
+  font-weight: 600;
+}
+
+/* 5. Sidebar Info List */
+body.dark-theme .info-card ul li {
+  color: var(--text-color);
+}
+
+body.dark-theme .info-card ul li::before {
+  color: var(--first-color);
+  /* Bullet points/Icons */
+}
+
+/* 6. Feedback History Items */
+body.dark-theme .history-item {
+  background-color: var(--body-color);
+  /* Slightly darker than the container */
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .history-item:hover {
+  border-color: var(--first-color);
+  background-color: rgba(52, 211, 153, 0.05);
+  /* Very faint green tint */
+}
+
+body.dark-theme .history-subject {
+  color: var(--title-color);
+}
+
+body.dark-theme .history-date {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .history-category {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+body.dark-theme .history-message {
+  color: var(--text-color);
+  border-top: 1px dashed var(--border-color);
+}
+
+/* 7. Admin Response Block */
+body.dark-theme .admin-response {
+  background-color: rgba(255, 255, 255, 0.03);
+  /* Subtle contrast */
+  border-left: 3px solid var(--first-color);
+}
+
+body.dark-theme .admin-response-header {
+  color: var(--first-color);
+  font-weight: 600;
+}
+
+body.dark-theme .admin-response-text {
+  color: var(--text-color);
+}
+
+/* 8. Status Badges Override */
+/* Ensures text is readable on dark backgrounds */
+body.dark-theme .status-pending {
+  background-color: rgba(234, 179, 8, 0.15);
+  color: #fde047;
+  /* Bright Yellow */
+  border: 1px solid rgba(234, 179, 8, 0.2);
+}
+
+body.dark-theme .status-resolved {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+  /* Bright Green */
+  border: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+body.dark-theme .status-rejected {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  /* Bright Red */
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+/* 9. No History Message */
+body.dark-theme .no-history {
+  color: var(--text-color-light);
+  border: 1px dashed var(--border-color);
+}
+
+/* =========================================
+   ACCOUNT PAGE DARK THEME OVERRIDES
+   ========================================= */
+
+/* 1. Main Containers & Tabs Content */
+body.dark-theme .accounts {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .account__tabs {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+/* THE MISSING PART FIXED HERE */
+body.dark-theme .tabs__content {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+}
+
+body.dark-theme .tab__content {
+  background-color: transparent;
+}
+
+/* 2. Tab Navigation Buttons */
+body.dark-theme .account__tab {
+  background-color: transparent;
+  color: var(--text-color);
+  border: 1px solid transparent;
+}
+
+body.dark-theme .account__tab:hover {
+  background-color: var(--body-color);
+  color: var(--first-color);
+}
+
+body.dark-theme .account__tab.active-tab {
+  background-color: rgba(52, 211, 153, 0.1);
+  /* --first-color low opacity */
+  border-color: var(--first-color);
+  color: var(--first-color);
+}
+
+body.dark-theme .tab__header {
+  color: var(--title-color);
+}
+
+body.dark-theme .tab__description {
+  color: var(--text-color);
+}
+
+/* 3. Dashboard Profile Card (Inside Dashboard Tab) */
+body.dark-theme .dashboard-profile-card {
+  background-color: var(--body-color);
+  /* Contrast against tabs__content */
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .account-summary-avatar {
+  background-color: var(--card-bg);
+  border: 2px solid var(--border-color);
+}
+
+body.dark-theme .account-summary-name {
+  color: var(--title-color);
+}
+
+body.dark-theme .account-summary-email,
+body.dark-theme .account-summary-meta,
+body.dark-theme .dashboard-meta {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .dashboard-meta__points {
+  background-color: rgba(52, 211, 153, 0.15);
+  color: var(--first-color);
+}
+
+/* 4. Stat Cards (Dashboard Grid) */
+body.dark-theme .account-stat-card {
+  background-color: var(--body-color);
+  /* Contrast against tabs__content */
+  border: 1px solid var(--border-color);
+  box-shadow: none;
+}
+
+body.dark-theme .stat-label {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .stat-value {
+  color: var(--title-color);
+}
+
+body.dark-theme .stat-icon {
+  background-color: var(--card-bg);
+  /* Darker circle behind icon */
+  filter: brightness(0.9);
+}
+
+/* 5. Dashboard Panels (Profile Completeness) */
+body.dark-theme .dashboard-panel {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .dashboard-panel__title,
+body.dark-theme .dashboard-panel__subtitle {
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-progress-bar {
+  background-color: var(--card-bg);
+}
+
+body.dark-theme .profile-progress-fill {
+  background-color: var(--first-color);
+}
+
+body.dark-theme .profile-progress-percent {
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-progress-hint {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .profile-check-item {
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .profile-check-item span strong {
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-check-item span small {
+  color: var(--text-color-light);
+}
+
+/* Status Badges */
+body.dark-theme .profile-check-badge--missing {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+body.dark-theme .profile-check-badge--done {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+}
+
+/* 6. Forms & Inputs (Profile/Password) */
+body.dark-theme .profile-edit-card {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .profile-section__title {
+  color: var(--title-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .form__label {
+  color: var(--title-color);
+}
+
+body.dark-theme .form__input {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .form__input:focus {
+  border-color: var(--first-color);
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.1);
+}
+
+body.dark-theme .form__input::placeholder {
+  color: var(--text-color-light);
+}
+
+/* Select Dropdown Options */
+body.dark-theme select.form__input option {
+  background-color: var(--card-bg);
+  color: var(--title-color);
+}
+
+/* 7. Profile Photo Uploader */
+body.dark-theme .photo-dropzone {
+  background-color: var(--card-bg);
+  border: 2px dashed var(--border-color);
+  color: var(--text-color);
+}
+
+body.dark-theme .photo-dropzone:hover {
+  border-color: var(--first-color);
+  background-color: rgba(52, 211, 153, 0.05);
+}
+
+body.dark-theme .photo-dropzone__browse {
+  color: var(--first-color);
+}
+
+body.dark-theme .profile-photo-current {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .photo-edit-controls {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .photo-edit-controls__title {
+  color: var(--text-color-light);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .photo-edit-btn {
+  background-color: var(--body-color);
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .photo-edit-btn:hover {
+  border-color: var(--first-color);
+  color: var(--first-color);
+}
+
+body.dark-theme .photo-or {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .photo-or::before,
+body.dark-theme .photo-or::after {
+  background-color: var(--border-color);
+}
+
+body.dark-theme .profile-photo-hint {
+  color: var(--text-color-light);
+}
+
+/* 8. Address Card */
+body.dark-theme .address-card {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .address-card__header {
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .address-card__title {
+  color: var(--title-color);
+}
+
+body.dark-theme .address-card__title i {
+  color: var(--first-color);
+}
+
+body.dark-theme .address-badge--default {
+  background-color: var(--first-color);
+  color: var(--body-color);
+}
+
+body.dark-theme .address-display {
+  color: var(--text-color);
+}
+
+body.dark-theme .address-info__item {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .address-info__item strong {
+  color: var(--title-color);
+}
+
+body.dark-theme .address-hint {
+  background-color: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.2);
+  color: var(--first-color);
+}
+
+body.dark-theme .address-empty {
+  border: 2px dashed var(--border-color);
+  background-color: var(--body-color);
+}
+
+body.dark-theme .address-empty__icon {
+  background-color: var(--card-bg);
+  color: var(--text-color-light);
+}
+
+body.dark-theme .address-empty__title {
+  color: var(--title-color);
+}
+
+/* 9. Password Change & Strength */
+body.dark-theme .password-change-card {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .password-change-info {
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+body.dark-theme .password-change-info h4 {
+  color: #bfdbfe;
+}
+
+body.dark-theme .password-label span {
+  color: var(--title-color);
+}
+
+body.dark-theme .password-input-wrapper {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .password-input-wrapper:focus-within {
+  border-color: var(--first-color);
+}
+
+body.dark-theme .password-input {
+  background-color: transparent !important;
+  border: none !important;
+  color: var(--title-color);
+}
+
+body.dark-theme .password-toggle {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .password-toggle:hover {
+  color: var(--first-color);
+}
+
+/* Strength Meter & Requirements */
+body.dark-theme .password-strength-bar {
+  background-color: var(--border-color);
+}
+
+body.dark-theme .password-strength-text {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .password-req-item {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .password-req-item[data-met="true"] {
+  color: var(--first-color);
+}
+
+body.dark-theme .password-match {
+  color: var(--first-color);
+}
+
+/* 1. Profile Checklist Container */
+body.dark-theme .profile-checklist {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  /* Remove any white background if set on the list itself */
+}
+
+/* 2. Profile Photo Row (Layout Container) */
+body.dark-theme .profile-edit-photo-row {
+  background-color: transparent;
+  border-color: var(--border-color);
+}
+
+/* 3. Address Card Header */
+body.dark-theme .address-card__header {
+  background-color: var(--body-color);
+  /* Slightly darker header for contrast */
+  border-bottom: 1px solid var(--border-color);
+  color: var(--title-color);
+}
+
+/* 4. Address Info Section */
+body.dark-theme .address-info {
+  background-color: transparent;
+  border-top: 1px dashed var(--border-color);
+  /* Separator line */
+  color: var(--text-color);
+}
+
+/* Ensure icons inside address-info are visible */
+body.dark-theme .address-info i {
+  color: var(--text-color-light);
+  background-color: var(--body-color);
+  /* If icons have circle backgrounds */
+}
+
+/* 5. Password Requirements Box */
+body.dark-theme .password-requirements {
+  background-color: var(--body-color);
+  /* Darker box inside the white card */
+  border: 1px solid var(--border-color);
+  color: var(--text-color-light);
+}
+
+/* Specific items inside the requirements box */
+body.dark-theme .password-req-item {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .password-req-item .req-icon {
+  background-color: var(--card-bg);
+  /* Dark background for small X or Check icons */
+  color: var(--text-color-light);
+}
+
+/* When requirement is met (Green) */
+body.dark-theme .password-req-item[data-met="true"] {
+  color: var(--first-color);
+}
+
+body.dark-theme .password-req-item[data-met="true"] .req-icon {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: var(--first-color);
+}
+
+/* =========================================
+   ADVANCED DARK THEME – ORDER PAGE
+   ========================================= */
+
+/* Global dark override */
+body.dark-theme {
+  background-color: var(--body-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* -----------------------------------------
+   PAGE CONTAINER
+----------------------------------------- */
+body.dark-theme .user-container {
+  background: var(--body-color);
+  margin: 0;
+  padding: 2.5rem 2rem;
+  max-width: 100%;
+  border: none;
+  box-shadow: none;
+}
+
+body.dark-theme h1 {
+  color: var(--title-color);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+body.dark-theme .user-container h1 {
+  background: linear-gradient(135deg, #c3cbda 0%, #1a202c 100%);
+  background-clip: text;
+}
+
+
+/* -----------------------------------------
+   FILTER BAR
+----------------------------------------- */
+body.dark-theme .filter-bar {
+  background: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  margin-bottom: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+body.dark-theme .filter-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+/* Toggle Advanced Search Button */
+body.dark-theme .toggle-advanced {
+  cursor: pointer;
+  color: var(--first-color);
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+body.dark-theme .toggle-advanced:hover {
+  text-decoration: underline;
+}
+
+/* Labels */
+body.dark-theme .basic-search label,
+body.dark-theme .filter-group label {
+  color: var(--title-color);
+  font-size: 0.9rem;
+}
+
+/* Inputs */
+body.dark-theme input[type="text"],
+body.dark-theme input[type="number"],
+body.dark-theme input[type="date"],
+body.dark-theme select {
+  background: var(--input-bg);
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+  padding: 10px;
+  border-radius: 6px;
+  width: 100%;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.dark-theme input:focus,
+body.dark-theme select:focus {
+  border-color: var(--first-color);
+  box-shadow: 0 0 4px rgba(52, 211, 153, 0.3);
+}
+
+/* Calendar icon fix */
+body.dark-theme ::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  opacity: 0.8;
+}
+
+/* Row spacing */
+body.dark-theme .advanced-row {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+/* -----------------------------------------
+   BUTTONS
+----------------------------------------- */
+body.dark-theme .btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* Primary */
+body.dark-theme .btn-primary {
+  background: var(--first-color);
+  color: #fff;
+  border: none;
+}
+
+body.dark-theme .btn-primary:hover {
+  opacity: 0.85;
+}
+
+/* Secondary */
+body.dark-theme .btn-secondary {
+  background: transparent;
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .btn-secondary:hover {
+  border-color: var(--title-color);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* -----------------------------------------
+   RESULTS INFO
+----------------------------------------- */
+body.dark-theme .results-info {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-color-light);
+}
+
+body.dark-theme .results-info strong {
+  color: var(--first-color);
+}
+
+/* -----------------------------------------
+   TABLE
+----------------------------------------- */
+body.dark-theme .table-container {
+  background: var(--card-bg);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  overflow-x: auto;
+}
+
+body.dark-theme table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+body.dark-theme table thead {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+body.dark-theme table th {
+  padding: 12px;
+  color: var(--title-color);
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+body.dark-theme table td {
+  padding: 12px;
+  color: var(--text-color);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+}
+
+/* Hover effect */
+body.dark-theme table tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Thumbnail */
+body.dark-theme .thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+/* -----------------------------------------
+   STATUS BADGES
+----------------------------------------- */
+body.dark-theme .status {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+  border: 1px solid transparent;
+}
+
+/* Pending */
+body.dark-theme .status.Pending {
+  background: rgba(234, 179, 8, 0.15);
+  color: #facc15;
+  border-color: rgba(234, 179, 8, 0.3);
+}
+
+/* Shipped */
+body.dark-theme .status.Shipped {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Delivered */
+body.dark-theme .status.Delivered {
+  background: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.35);
+}
+
+/* Cancelled */
+body.dark-theme .status.Cancelled {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* -----------------------------------------
+   PAGINATION
+----------------------------------------- */
+body.dark-theme .pagination {
+  margin: 2rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+body.dark-theme .pagination .btn {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .pagination .btn:hover:not(.disabled) {
+  background: var(--first-color);
+  color: #fff;
+  border-color: var(--first-color);
+}
+
+body.dark-theme .pagination .btn.disabled {
+  opacity: 0.5;
+  background: var(--body-color);
+  color: var(--text-color-light);
+}
+
+body.dark-theme .pagination .page-info {
+  color: var(--text-color-light);
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+}
+
+/* -----------------------------------------
+   RESPONSIVENESS
+----------------------------------------- */
+@media (max-width: 600px) {
+  body.dark-theme .advanced-row {
+    flex-direction: column;
+  }
+
+  body.dark-theme h1 {
+    font-size: 1.6rem;
+  }
+
+  body.dark-theme .thumb {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* =========================================
+   HOME PAGE DARK THEME OVERRIDES
+   ========================================= */
+
+/* 1. Home Hero Section */
+body.dark-theme .home {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border-bottom: 1px solid var(--border-color);
+}
+
+body.dark-theme .home__subtitle {
+  color: var(--first-color);
+}
+
+body.dark-theme .home__title {
+  color: var(--title-color);
+}
+
+body.dark-theme .home__description {
+  color: var(--text-color);
+}
+
+body.dark-theme .home__img {
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.4)) brightness(0.9);
+}
+
+
+/* 2. Shop By Category Section */
+body.dark-theme .shop-category {
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 50%, #1e293b 100%);
+  border-top: 1px solid var(--border-color);
+}
+
+body.dark-theme .shop-category__header .section__title,
+body.dark-theme .shop-category__subtitle {
+  color: var(--title-color);
+}
+
+body.dark-theme .category-card {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .category-card:hover {
+  border-color: var(--first-color);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .category-card__image {
+  background-color: #334155;
+}
+
+body.dark-theme .category-card__title {
+  color: var(--title-color);
+}
+
+/* 3. Popular Products (Categories) Section */
+body.dark-theme .categories {
+  background-color: var(--body-color);
+  border-top: 1px solid var(--border-color);
+}
+
+body.dark-theme .categories .section__title,
+body.dark-theme .categories__subtitle {
+  color: var(--title-color);
+}
+
+body.dark-theme .categories__viewport {
+  background-color: var(--container-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .category__item {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .category__item:hover {
+  border-color: var(--first-color);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .category__img {
+  background-color: #1e293b;
+}
+
+body.dark-theme .category__title {
+  color: var(--title-color);
+}
+
+/* 4. Slider Buttons */
+body.dark-theme .cat-btn {
+  background-color: var(--container-color);
+  border: 1px solid var(--border-color);
+  color: var(--first-color);
+}
+
+body.dark-theme .cat-btn:hover:not(:disabled) {
+  background-color: var(--first-color);
+  color: var(--body-color);
+  border-color: var(--first-color);
+}
+
+body.dark-theme .cat-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+/* 5. Footer Specific Fixes for Home */
+body.dark-theme .footer {
+  background-color: var(--footer-bg);
+  border-top: 1px solid var(--border-color);
+}
+
+/* =========================================
+   CHATBOT DARK THEME OVERRIDES
+   ========================================= */
+body.dark-theme .chat-widget {
+  background: rgba(30, 41, 59, 0.98);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .chat-body {
+  background: linear-gradient(to bottom, #0f172a 0%, #1e293b 100%);
+}
+
+body.dark-theme .bot {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  color: #f1f5f9;
+  border-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .bot::after {
+  border-right-color: #334155;
+}
+
+body.dark-theme .chat-input-area {
+  background: #1e293b;
+  border-top-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .chat-input-area input {
+  background: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-theme .chat-input-area input:focus {
+  border-color: #7ed97e;
+}
+
+/* =========================================
+   PRODUCT LIST PAGE DARK THEME
+   ========================================= */
+
+body.dark-theme .products-page {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .page-title,
+body.dark-theme .product-count,
+body.dark-theme .sidebar-title,
+body.dark-theme .filter-label,
+body.dark-theme .product-price,
+body.dark-theme .product-name a {
+  color: var(--title-color);
+}
+
+body.dark-theme .page-subtitle,
+body.dark-theme .price-separator,
+body.dark-theme .product-category {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .filters-sidebar,
+body.dark-theme .product-card,
+body.dark-theme .mobile-filter-btn {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .product-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border-color: var(--first-color);
+}
+
+body.dark-theme .search-input,
+body.dark-theme .filter-select,
+body.dark-theme .price-input,
+body.dark-theme .sort-select {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .search-input:focus,
+body.dark-theme .filter-select:focus,
+body.dark-theme .price-input:focus,
+body.dark-theme .sort-select:focus {
+  border-color: var(--first-color);
+  box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.1);
+}
+
+body.dark-theme .loading-overlay {
+  background-color: rgba(15, 23, 42, 0.8);
+}
+
+body.dark-theme .spinner {
+  border-color: var(--border-color);
+  border-top-color: var(--first-color);
+}
+
+body.dark-theme .action-btn {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .add-to-cart-btn {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+  color: var(--first-color);
+}
+
+body.dark-theme .pagination {
+  border-top: 1px solid var(--border-color);
+}
+
+/* =========================================
+   PRODUCT DETAILS PAGE DARK THEME
+   ========================================= */
+
+body.dark-theme .product-details-page {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .product-details-page .gallery__main,
+body.dark-theme .product-details-page .gallery__thumb,
+body.dark-theme .product-details-page .product-info,
+body.dark-theme .product-details-page .reviews-section {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .product-details-page .product-title,
+body.dark-theme .product-details-page .rating-number,
+body.dark-theme .product-details-page .quantity-input,
+body.dark-theme .product-details-page .section-title,
+body.dark-theme .product-details-page .rating-score,
+body.dark-theme .product-details-page .review-author,
+body.dark-theme .product-details-page .related-title,
+body.dark-theme .product-details-page .product-price,
+body.dark-theme .product-details-page .meta-value,
+body.dark-theme .product-details-page .section-label {
+  color: var(--title-color);
+}
+
+body.dark-theme .product-details-page .product-description,
+body.dark-theme .product-details-page .feature-text,
+body.dark-theme .product-details-page .meta-label,
+body.dark-theme .product-details-page .rating-count,
+body.dark-theme .product-details-page .review-text,
+body.dark-theme .product-details-page .rating-text,
+body.dark-theme .product-details-page .product-meta .meta-item,
+body.dark-theme .product-details-page .review-date {
+  color: var(--text-color);
+}
+
+body.dark-theme .product-details-page .product-price-section,
+body.dark-theme .product-details-page .feature-item,
+body.dark-theme .product-details-page .reviews-summary,
+body.dark-theme .product-details-page .product-meta,
+body.dark-theme .product-details-page .feature-icon {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .product-details-page .star {
+  color: #334155;
+  /* Dark gray for empty stars */
+}
+
+body.dark-theme .product-details-page .star.filled,
+body.dark-theme .product-details-page .star.half {
+  color: #fbbf24;
+}
+
+body.dark-theme .product-details-page .quantity-selector,
+body.dark-theme .product-details-page .review-card,
+body.dark-theme .product-details-page .product-card,
+body.dark-theme .product-details-page .rating-row,
+body.dark-theme .product-details-page .qty-btn,
+body.dark-theme .product-details-page .btn-icon {
+  border-color: var(--border-color);
+  background-color: var(--body-color);
+}
+
+
+body.dark-theme .product-details-page .qty-btn,
+body.dark-theme .product-details-page .btn-icon {
+  background-color: var(--body-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .product-details-page .qty-btn:hover:not(:disabled),
+body.dark-theme .product-details-page .btn-icon:hover {
+  background-color: var(--first-color);
+  color: var(--body-color);
+  border-color: var(--first-color);
+}
+
+body.dark-theme .product-details-page .quantity-input {
+  background-color: transparent;
+}
+
+body.dark-theme .product-details-page .review-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+body.dark-theme .product-details-page .stock-badge.in-stock {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #86efac;
+}
+
+body.dark-theme .product-details-page .stock-badge.out-of-stock {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+body.dark-theme .product-details-page .rating-stars,
+body.dark-theme .product-details-page .rating-stars-large,
+body.dark-theme .product-details-page .product-rating-small {
+  color: #fbbf24;
+}
+
+/* =========================================
+   WISHLIST & CART PAGES DARK THEME
+   ========================================= */
+
+body.dark-theme .wishlist-page,
+body.dark-theme .cart-page {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .wishlist-page .container,
+body.dark-theme .cart-page .container {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .wishlist-page h1,
+body.dark-theme .cart-page h1,
+body.dark-theme .wishlist-page .item-details h3,
+body.dark-theme .cart-page .item-details h3,
+body.dark-theme .wishlist-item .item-price,
+body.dark-theme .cart-item .item-price,
+body.dark-theme .cart-item .item-subtotal,
+body.dark-theme .cart-page .summary-row.total,
+body.dark-theme .wishlist-page .modal-content h3,
+body.dark-theme .cart-page .modal-content h3 {
+  color: var(--title-color);
+}
+
+body.dark-theme .wishlist-page .item-stock,
+body.dark-theme .wishlist-page .item-date,
+body.dark-theme .cart-page .stock-info,
+body.dark-theme .cart-page .summary-row,
+body.dark-theme .wishlist-page .modal-content p,
+body.dark-theme .cart-page .modal-content p,
+body.dark-theme .wishlist-page .select-all-container,
+body.dark-theme .cart-page .select-all-container {
+  color: var(--text-color);
+}
+
+body.dark-theme .wishlist-page .btn,
+body.dark-theme .cart-page .btn {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .wishlist-page .btn:hover,
+body.dark-theme .cart-page .btn:hover {
+  background-color: var(--first-color);
+  border-color: var(--first-color);
+  color: var(--body-color);
+}
+
+body.dark-theme .wishlist-page .btn-primary,
+body.dark-theme .cart-page .btn-primary,
+body.dark-theme .wishlist-page .btn-success,
+body.dark-theme .cart-page .btn-success {
+  background-color: var(--first-color);
+  border-color: var(--first-color);
+  color: var(--body-color);
+}
+
+body.dark-theme .wishlist-page .btn-primary:hover,
+body.dark-theme .cart-page .btn-primary:hover,
+body.dark-theme .wishlist-page .btn-success:hover,
+body.dark-theme .cart-page .btn-success:hover {
+  background-color: transparent;
+  color: var(--first-color);
+}
+
+body.dark-theme .wishlist-page .wishlist-header,
+body.dark-theme .cart-page .cart-header,
+body.dark-theme .wishlist-page .wishlist-item,
+body.dark-theme .cart-page .cart-item,
+body.dark-theme .wishlist-page .batch-actions,
+body.dark-theme .cart-page .batch-actions,
+body.dark-theme .cart-page .cart-summary,
+body.dark-theme .wishlist-page .loading,
+body.dark-theme .cart-page .loading {
+  border-color: var(--border-color);
+}
+
+body.dark-theme .wishlist-page .wishlist-item:hover,
+body.dark-theme .cart-page .cart-item:hover,
+body.dark-theme .cart-page .summary-row.total,
+body.dark-theme .wishlist-page .batch-actions,
+body.dark-theme .cart-page .batch-actions,
+body.dark-theme .wishlist-page .loading,
+body.dark-theme .cart-page .loading,
+body.dark-theme .cart-page .cart-summary {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+body.dark-theme .wishlist-page .item-image,
+body.dark-theme .cart-page .item-image,
+body.dark-theme .cart-page .quantity-input {
+  border-color: var(--border-color);
+  background-color: var(--body-color);
+}
+
+body.dark-theme .cart-page .quantity-input {
+  color: var(--title-color);
+}
+
+body.dark-theme .cart-page .quantity-input:focus {
+  border-color: var(--first-color);
+}
+
+body.dark-theme .wishlist-page .modal-content,
+body.dark-theme .cart-page .modal-content {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .wishlist-page .btn-remove,
+body.dark-theme .cart-page .btn-remove {
+  color: #64748b;
+}
+
+body.dark-theme .wishlist-page .btn-remove:hover,
+body.dark-theme .cart-page .btn-remove:hover {
+  color: #ef4444;
+}
+
+body.dark-theme .wishlist-page .btn-remove:hover::before,
+body.dark-theme .cart-page .btn-remove:hover::before {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+body.dark-theme .cart-page .status-unavailable {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+body.dark-theme .wishlist-page .item-select,
+body.dark-theme .wishlist-page #select-all,
+body.dark-theme .cart-page .item-select,
+body.dark-theme .cart-page #select-all {
+  accent-color: var(--first-color);
+}
+
+body.dark-theme .wishlist-page .wishlist-empty div,
+body.dark-theme .cart-page .cart-empty div {
+  color: var(--text-color-light);
+  opacity: 0.5;
+}
+
+body.dark-theme .wishlist-page .wishlist-empty h2,
+body.dark-theme .cart-page .cart-empty h2 {
+  color: var(--title-color);
+}
+
+body.dark-theme .wishlist-page .alert-success,
+body.dark-theme .cart-page .alert-success,
+body.dark-theme .wishlist-page .alert-error,
+body.dark-theme .cart-page .alert-error {
+  background-color: var(--container-color);
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================
+   ACCOUNTS PAGE DARK THEME
+   ========================================= */
+
+body.dark-theme .accounts {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .profile-sidebar,
+body.dark-theme .content-panel,
+body.dark-theme .profile-edit-card,
+body.dark-theme .password-change-card,
+body.dark-theme .address-card,
+body.dark-theme .profile-photo-modal__content,
+body.dark-theme .address-edit-modal__content {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-theme .profile-sidebar__name,
+body.dark-theme .content-panel__title,
+body.dark-theme .dashboard-panel__title,
+body.dark-theme .account-summary-name,
+body.dark-theme .address-card__title,
+body.dark-theme .profile-section__title,
+body.dark-theme .profile-photo-modal__title,
+body.dark-theme .address-edit-modal__title,
+body.dark-theme .dashboard-panel__subtitle,
+body.dark-theme .stat-value,
+body.dark-theme .profile-check-item strong,
+body.dark-theme .password-change-info h4,
+body.dark-theme .password-label span,
+body.dark-theme .form__label span,
+body.dark-theme .address-line {
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-sidebar__email,
+body.dark-theme .content-panel__description,
+body.dark-theme .account-summary-email,
+body.dark-theme .address-empty__description,
+body.dark-theme .password-change-info p,
+body.dark-theme .profile-check-item small,
+body.dark-theme .profile-progress-hint,
+body.dark-theme .address-info__item,
+body.dark-theme .address-hint p,
+body.dark-theme .password-req-item span,
+body.dark-theme .photo-dropzone__text,
+body.dark-theme .profile-photo-hint {
+  color: var(--text-color);
+}
+
+body.dark-theme .profile-menu__item {
+  background-color: rgba(255, 255, 255, 0.03);
+  color: var(--text-color);
+}
+
+body.dark-theme .profile-menu__item i {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .profile-menu__item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-menu__item.active {
+  background-color: var(--first-color);
+  color: var(--body-color);
+  box-shadow: 0 8px 15px rgba(168, 230, 207, 0.2);
+}
+
+body.dark-theme .profile-menu__item.active i {
+  color: var(--body-color);
+}
+
+body.dark-theme .account-stat-card {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .account-stats .account-stat-card.stat-card--orders,
+body.dark-theme .account-stats .account-stat-card.stat-card--spent,
+body.dark-theme .account-stats .account-stat-card.stat-card--active,
+body.dark-theme .account-stats .account-stat-card.stat-card--wishlist {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+body.dark-theme .stat-label {
+  color: var(--text-color-light) !important;
+}
+
+body.dark-theme .stat-value {
+  color: var(--title-color) !important;
+}
+
+body.dark-theme .stat-icon {
+  background-color: var(--first-color) !important;
+  color: var(--body-color) !important;
+}
+
+body.dark-theme .account-stat-card:hover {
+  border-color: var(--first-color) !important;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .profile-check-item {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+  border-color: var(--border-color) !important;
+}
+
+body.dark-theme .profile-check-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .profile-progress-bar {
+  background-color: var(--body-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .password-change-info,
+body.dark-theme .photo-dropzone,
+body.dark-theme .profile-section {
+  background-color: rgba(255, 255, 255, 0.02);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .password-label .password-input-wrapper input,
+body.dark-theme .form__label input,
+body.dark-theme .form__label select,
+body.dark-theme .form__label textarea {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .profile-editable-field[readonly] {
+  background-color: rgba(255, 255, 255, 0.05);
+  cursor: not-allowed;
+}
+
+body.dark-theme .password-toggle i,
+body.dark-theme .photo-dropzone-icon i,
+body.dark-theme .address-empty__icon i,
+body.dark-theme .stat-icon i,
+body.dark-theme .profile-check-badge--missing {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .profile-photo-modal,
+body.dark-theme .address-edit-modal {
+  background-color: rgba(0, 0, 0, 0.85);
+}
+
+body.dark-theme .profile-photo-modal__close:hover,
+body.dark-theme .address-edit-modal__close:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .profile-photo-badge {
+  border-color: var(--container-color);
+}
+
+body.dark-theme .photo-dropzone__text strong,
+body.dark-theme .photo-dropzone__browse {
+  color: var(--title-color);
+}
+
+body.dark-theme .address-card__header {
+  border-bottom-color: var(--border-color);
+}
+
+body.dark-theme .content-panel__points {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+  border-color: rgba(52, 211, 153, 0.2);
+}
+
+body.dark-theme .profile-check-badge--done {
+  background-color: rgba(52, 211, 153, 0.2);
+  color: #34d399;
+}
+
+body.dark-theme .btn--outline {
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .btn--outline:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .password-strength-bar {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .password-req-item[data-valid="true"] span {
+  color: #34d399;
+}
+
+body.dark-theme .password-match[style*="display: flex"] span {
+  color: #34d399;
+}
+
+body.dark-theme .alert {
+  background-color: var(--container-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .alert--success {
+  border-left: 4px solid #34d399;
+  background-color: rgba(52, 211, 153, 0.05);
+}
+
+body.dark-theme .alert--danger {
+  border-left: 4px solid #ef4444;
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+body.dark-theme .profile-photo-hint {
+  background-color: var(--body-color);
+  border-left-color: var(--border-color);
+}
+
+/* =========================================
+   CHECKOUT PAGE DARK THEME
+   ========================================= */
+
+body.dark-theme .checkout-page {
+  background-color: var(--body-color);
+}
+
+body.dark-theme .checkout-page .page-title,
+body.dark-theme .checkout-page .section-title,
+body.dark-theme .checkout-page .summary-product-name,
+body.dark-theme .checkout-page .summary-product-price,
+body.dark-theme .checkout-page .price-row span:not(.discount),
+body.dark-theme .checkout-page .address-line.primary,
+body.dark-theme .checkout-page .btn-secondary {
+  color: var(--title-color);
+}
+
+body.dark-theme .checkout-page .section {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-theme .checkout-page .section-title {
+  border-bottom-color: var(--first-color);
+}
+
+body.dark-theme .checkout-page .address-option {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .address-option:hover {
+  border-color: var(--first-color);
+}
+
+body.dark-theme .checkout-page .address-line {
+  color: var(--text-color);
+}
+
+body.dark-theme .checkout-page .no-addresses,
+body.dark-theme .checkout-page .address-form {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .add-address-toggle {
+  background-color: var(--body-color);
+  color: var(--first-color);
+  border-color: var(--first-color);
+}
+
+body.dark-theme .checkout-page .add-address-toggle:hover {
+  background-color: var(--first-color);
+  color: var(--body-color);
+}
+
+body.dark-theme .checkout-page label {
+  color: var(--text-color-light);
+}
+
+body.dark-theme .checkout-page input[type="text"],
+body.dark-theme .checkout-page .voucher-input {
+  background-color: var(--container-color);
+  border-color: var(--border-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .checkout-page input[type="text"]:focus,
+body.dark-theme .checkout-page .voucher-input:focus {
+  border-color: var(--first-color);
+}
+
+body.dark-theme .checkout-page .summary-product {
+  border-bottom-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .summary-product-meta,
+body.dark-theme .checkout-page .price-row {
+  color: var(--text-color);
+}
+
+body.dark-theme .checkout-page .price-summary,
+body.dark-theme .checkout-page .price-row.total {
+  border-top-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .price-row.total {
+  color: var(--first-color);
+}
+
+body.dark-theme .checkout-page .btn-apply {
+  background-color: var(--body-color);
+  color: var(--title-color);
+  border: 1px solid var(--border-color);
+}
+
+body.dark-theme .checkout-page .btn-apply:hover {
+  background-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .btn-primary {
+  background-color: var(--first-color);
+  color: var(--body-color);
+}
+
+body.dark-theme .checkout-page .btn-primary:hover {
+  background-color: #34d399;
+  /* Slightly lighter mint */
+}
+
+body.dark-theme .checkout-page .btn-secondary {
+  background-color: var(--body-color);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page .btn-secondary:hover {
+  background-color: var(--container-color);
+}
+
+body.dark-theme .checkout-page #clearAddressBtn {
+  background: var(--body-color);
+  color: var(--text-color-light);
+  border-color: var(--border-color);
+}
+
+body.dark-theme .checkout-page #clearAddressBtn:hover {
+  background: var(--container-color);
+  color: var(--title-color);
+}
+
+body.dark-theme .checkout-page .alert-error {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #fca5a5;
+  border-left-color: #ef4444;
+}
+
+body.dark-theme .checkout-page .alert-success {
+  background-color: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+  border-left-color: #10b981;
+}
+
+body.dark-theme .checkout-page .summary-product-img {
+  border-color: var(--border-color);
+  background-color: white;
+  /* Keep product images on white if they have transparency issues */
+}
